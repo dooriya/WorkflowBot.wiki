@@ -9,7 +9,7 @@ When user gets an Adaptive Card, it can provide one or more buttons in the card 
  
 ### How it works?
 The following diagram illustrated how to respond to a adaptive card action with TeamsFx SDK:
-![image](./assets/card-action.png)
+![image](https://github.com/dooriya/WorkflowBot/blob/main/assets/card-action.png)
 
 * `Action Card`: the card where you define your action that users can invoke (click button).
 * `Response Card`: the card to respond to the action when user invoke it from the action card.
@@ -115,7 +115,7 @@ Earlier if Adaptive Cards were sent in a Teams channel / group chat, all users w
 
 ### How it works?
 The following diagram illustrated how to provide user-specific view with `refresh` model:
-![image](./assets/user-speecific-view.png)
+![image](https://github.com/dooriya/WorkflowBot/blob/main/assets/user-specific-view.png)
 
 * `Base card`: The bot sends the message with the base version of the card. This base card can be sent as a bot notification, or command response, or any card action response. All members of the conversation can view the same. The base card will be automatically refreshed to the users defined in `userIds` in the `refresh` property of the base card. 
 * `Refresh behavior`: Teams clients will automatically trigger a refresh when a user views the message and the last refresh response is older than a minute. The user-specific view handler will be invoked to return a card view (`Response Card`) for specific user (`UserA`). And for other users in the conversation, they still view the base card. 
@@ -286,13 +286,13 @@ export interface TeamsFxAdaptiveCardActionHandler {
 ### Customize adaptive card response
 You can use the `adaptiveCardResponse` property in handler to customize how the bot send the adaptive card to users. There're 3 options to customize:
 - `AdaptiveCardResponse.ReplaceForInteractor`: this is the default behavior. The response card will be replaced the current one (the card where the button is defined) for the interactor who trigger the action. And user users in the conversation still view the original action card.
-![image](./assets/replace-for-interactor.gif)
+![image](https://github.com/dooriya/WorkflowBot/blob/main/assets/replace-for-interactor.gif)
 
 - `AdaptiveCardResponse.ReplaceForAll`: The response card will be replaced the action card, and all users in the chat can view this response card.
-![image](./assets/replace-for-all.gif)
+![image](https://github.com/dooriya/WorkflowBot/blob/main/assets/replace-for-all.gif)
 
 - `AdaptiveCardResponse.NewForAll`: The response card will be sent as a separate message in the conversation that won't replace the action card. And all users in the chat view this card response.
-![image](./assets/new-for-all.gif)
+![image](https://github.com/dooriya/WorkflowBot/blob/main/assets/new-for-all.gif)
 
 ### Response with text message
 Instead of using adaptive card for card action response, you can simply respond with a text message using `CardPromptMessage`. Below is sample code for using `CardPromptMessage` for a text message.
@@ -308,7 +308,7 @@ async handleActionInvoked(context: TurnContext, actionData: any): Promise<IAdapt
 
 The response message will be rendered in Teams as below:
 
-<img src="./assets/info-message-response.png" alt="info-message-response" width="600"/>
+<img src="https://github.com/dooriya/WorkflowBot/blob/main/assets/info-message-response.png" alt="info-message-response" width="600"/>
 
 ### Error handling
 Similar to respond with a text message, you can also use `CardPromptMessage` to return an error message if user error occurs in the action invoke. You need to specify `CardPromptMessageType.Error` for the `type` property in your `CardPromptMessage`, for example:
@@ -324,7 +324,7 @@ async handleActionInvoked(context: TurnContext, actionData: any): Promise<IAdapt
 
 The response message will be rendered in Teams as below:
 
-<img src="./assets/error-message-response.png" alt="error-message-response" width="600"/>
+<img src="https://github.com/dooriya/WorkflowBot/blob/main/assets/error-message-response.png" alt="error-message-response" width="600"/>
 
 ## Related documents
 - [Adaptive Card Universal Action](https://docs.microsoft.com/microsoftteams/platform/task-modules-and-cards/cards/universal-actions-for-adaptive-cards/overview)
