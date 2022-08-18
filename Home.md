@@ -121,7 +121,7 @@ The following diagram illustrated how to provide user-specific view with `refres
 * `Refresh behavior`: Teams clients will automatically trigger a refresh when a user views the message and the last refresh response is older than a minute. The user-specific view handler will be invoked to return a card view (`Response Card`) for specific user (`UserA`). And for other users in the conversation, they still view the base card. 
 
 The following gif illustrated how user-specific views shows in Teams:
-![user-specific-views](./assets/user-specific-views.gif)
+![user-specific-views](https://github.com/dooriya/WorkflowBot/blob/main/assets/user-specific-views.gif)
 
 #### Steps to add user-specific view
 Below are the steps to implement this pattern with TeamsFx SDK.
